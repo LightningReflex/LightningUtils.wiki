@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Wiki for LightningUtils. This will guide you through configuration, commands, and other features that are available.
 
 
